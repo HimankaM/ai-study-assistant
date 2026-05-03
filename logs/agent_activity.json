@@ -1,0 +1,1423 @@
+[
+  {
+    "timestamp": "2026-04-30 09:15:17",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "Photosynthesis",
+    "output": "Study assistant pipeline initiated"
+  },
+  {
+    "timestamp": "2026-04-30 09:59:44",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "Photosynthesis",
+    "output": "Study assistant pipeline initiated"
+  },
+  {
+    "timestamp": "2026-04-30 10:00:24",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "Photosynthesis",
+    "output": "Study assistant pipeline initiated"
+  },
+  {
+    "timestamp": "2026-04-30 10:01:15",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "Photosynthesis",
+    "output": "Photosynthesis ( FOH-t\u0259-SINTH-\u0259-sis) is a system of biological processes by which photopigment-bearing autotrophic organisms, such as most plants, algae and cyanobacteria, convert light energy \u2014 typic"
+  },
+  {
+    "timestamp": "2026-04-30 10:03:51",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Photosynthesis",
+    "output": "SUCCESS: Notes saved to 'notes/photosynthesis_20260430_100351.txt'"
+  },
+  {
+    "timestamp": "2026-04-30 10:05:48",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Photosynthesis",
+    "output": "SUCCESS: Notes saved to 'notes/photosynthesis_20260430_100548.txt'"
+  },
+  {
+    "timestamp": "2026-04-30 10:08:25",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Photosynthesis",
+    "output": "SUCCESS: Notes saved to 'notes/photosynthesis_20260430_100825.txt'"
+  },
+  {
+    "timestamp": "2026-04-30 10:10:15",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Photosynthesis",
+    "output": "SUCCESS: Notes saved to 'notes/photosynthesis_20260430_101015.txt'"
+  },
+  {
+    "timestamp": "2026-04-30 10:13:01",
+    "agent": "System",
+    "action": "pipeline_complete",
+    "input": "Photosynthesis",
+    "output": "All agents finished successfully"
+  },
+  {
+    "timestamp": "2026-04-30 10:24:25",
+    "agent": "TestAgent",
+    "action": "test_action",
+    "input": "input_data",
+    "output": "output_data"
+  },
+  {
+    "timestamp": "2026-04-30 10:24:25",
+    "agent": "ResearchAgent",
+    "action": "search",
+    "input": "Gravity",
+    "output": "Result text"
+  },
+  {
+    "timestamp": "2026-04-30 10:24:25",
+    "agent": "TestAgent",
+    "action": "json_test",
+    "input": "input",
+    "output": "output"
+  },
+  {
+    "timestamp": "2026-04-30 10:24:25",
+    "agent": "SummarizerAgent",
+    "action": "save_notes",
+    "input": "topic",
+    "output": "saved"
+  },
+  {
+    "timestamp": "2026-04-30 10:24:25",
+    "agent": "Agent1",
+    "action": "action1",
+    "input": "in1",
+    "output": "out1"
+  },
+  {
+    "timestamp": "2026-04-30 10:24:25",
+    "agent": "Agent2",
+    "action": "action2",
+    "input": "in2",
+    "output": "out2"
+  },
+  {
+    "timestamp": "2026-04-30 10:29:28",
+    "agent": "TestAgent",
+    "action": "test_action",
+    "input": "input_data",
+    "output": "output_data"
+  },
+  {
+    "timestamp": "2026-04-30 10:29:28",
+    "agent": "ResearchAgent",
+    "action": "search",
+    "input": "Gravity",
+    "output": "Result text"
+  },
+  {
+    "timestamp": "2026-04-30 10:29:28",
+    "agent": "TestAgent",
+    "action": "json_test",
+    "input": "input",
+    "output": "output"
+  },
+  {
+    "timestamp": "2026-04-30 10:29:28",
+    "agent": "SummarizerAgent",
+    "action": "save_notes",
+    "input": "topic",
+    "output": "saved"
+  },
+  {
+    "timestamp": "2026-04-30 10:29:28",
+    "agent": "Agent1",
+    "action": "action1",
+    "input": "in1",
+    "output": "out1"
+  },
+  {
+    "timestamp": "2026-04-30 10:29:28",
+    "agent": "Agent2",
+    "action": "action2",
+    "input": "in2",
+    "output": "out2"
+  },
+  {
+    "timestamp": "2026-05-02 04:35:50",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "Black Holes",
+    "output": "initiated"
+  },
+  {
+    "timestamp": "2026-05-02 04:42:33",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "Black Holes",
+    "output": "initiated"
+  },
+  {
+    "timestamp": "2026-05-02 04:43:22",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "Black Holes",
+    "output": "A black hole is an astronomical body so compact that its gravity prevents anything, including light, from escaping. Albert Einstein's theory of general relativity, which describes gravitation as the c"
+  },
+  {
+    "timestamp": "2026-05-02 12:55:25",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "black holes",
+    "output": "initiated"
+  },
+  {
+    "timestamp": "2026-05-02 13:01:36",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "black holes",
+    "output": "initiated"
+  },
+  {
+    "timestamp": "2026-05-02 13:02:13",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "black holes",
+    "output": "A black hole is an astronomical body so compact that its gravity prevents anything, including light, from escaping. Albert Einstein's theory of general relativity, which describes gravitation as the c"
+  },
+  {
+    "timestamp": "2026-05-02 13:03:23",
+    "agent": "QuizAgent",
+    "action": "read_latest_notes",
+    "input": "black holes",
+    "output": "ERROR: No saved notes found for topic 'black holes'."
+  },
+  {
+    "timestamp": "2026-05-02 13:03:26",
+    "agent": "System",
+    "action": "pipeline_complete",
+    "input": "black holes",
+    "output": "success"
+  },
+  {
+    "timestamp": "2026-05-02 13:11:41",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "Gravity",
+    "output": "initiated"
+  },
+  {
+    "timestamp": "2026-05-02 13:12:00",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "Gravity",
+    "output": "No Wikipedia page found for 'Gravity'."
+  },
+  {
+    "timestamp": "2026-05-02 13:12:24",
+    "agent": "QuizAgent",
+    "action": "read_latest_notes",
+    "input": "Gravity",
+    "output": "ERROR: No saved notes found for topic 'Gravity'."
+  },
+  {
+    "timestamp": "2026-05-02 13:12:32",
+    "agent": "System",
+    "action": "pipeline_complete",
+    "input": "Gravity",
+    "output": "success"
+  },
+  {
+    "timestamp": "2026-05-02 13:12:43",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "Photosynthesis",
+    "output": "initiated"
+  },
+  {
+    "timestamp": "2026-05-02 13:12:52",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "Photosynthesis",
+    "output": "Photosynthesis ( FOH-t\u0259-SINTH-\u0259-sis) is a system of biological processes by which photopigment-bearing autotrophic organisms, such as most plants, algae and cyanobacteria, convert light energy \u2014 typic"
+  },
+  {
+    "timestamp": "2026-05-02 13:13:30",
+    "agent": "QuizAgent",
+    "action": "read_latest_notes",
+    "input": "Photosynthesis",
+    "output": "Topic: Photosynthesis\nGenerated: 2026-04-30 10:10:15\n==================================================\n\nPhotosynthesis is a system of biological processes by which photopigment-bearing autotrophic or"
+  },
+  {
+    "timestamp": "2026-05-02 13:13:48",
+    "agent": "System",
+    "action": "pipeline_complete",
+    "input": "Photosynthesis",
+    "output": "success"
+  },
+  {
+    "timestamp": "2026-05-02 13:16:51",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "Black holes",
+    "output": "Study assistant pipeline initiated"
+  },
+  {
+    "timestamp": "2026-05-02 13:17:02",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "Black holes",
+    "output": "A black hole is an astronomical body so compact that its gravity prevents anything, including light, from escaping. Albert Einstein's theory of general relativity, which describes gravitation as the c"
+  },
+  {
+    "timestamp": "2026-05-02 13:17:59",
+    "agent": "QuizAgent",
+    "action": "read_latest_notes",
+    "input": "Black holes",
+    "output": "ERROR: No saved notes found for topic 'Black holes'."
+  },
+  {
+    "timestamp": "2026-05-02 13:19:41",
+    "agent": "System",
+    "action": "pipeline_complete",
+    "input": "Black holes",
+    "output": "All agents finished successfully"
+  },
+  {
+    "timestamp": "2026-05-02 14:07:40",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "Gravity",
+    "output": "Study assistant pipeline initiated"
+  },
+  {
+    "timestamp": "2026-05-02 14:08:00",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "Gravity",
+    "output": "No Wikipedia page found for 'Gravity'."
+  },
+  {
+    "timestamp": "2026-05-02 14:10:05",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Gravity",
+    "output": "SUCCESS: Notes saved to 'notes/gravity_20260502_141005.txt'"
+  },
+  {
+    "timestamp": "2026-05-02 14:10:29",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Gravity",
+    "output": "SUCCESS: Notes saved to 'notes/gravity_20260502_141029.txt'"
+  },
+  {
+    "timestamp": "2026-05-02 14:15:41",
+    "agent": "QuizAgent",
+    "action": "read_latest_notes",
+    "input": "Gravity",
+    "output": "Topic: Gravity\nGenerated: 2026-05-02 14:10:29\n==================================================\n\n[{\\\"name\\\": [\\\"Gravity\\\", \\\"Force of Attraction\\\"]}, {\\\"detail\\\": [\\\"It is one of the four fundamental"
+  },
+  {
+    "timestamp": "2026-05-02 14:16:01",
+    "agent": "System",
+    "action": "pipeline_complete",
+    "input": "Gravity",
+    "output": "All agents finished successfully"
+  },
+  {
+    "timestamp": "2026-05-02 14:20:13",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "Photosynthesis",
+    "output": "Study assistant pipeline initiated"
+  },
+  {
+    "timestamp": "2026-05-02 14:20:22",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "Photosynthesis",
+    "output": "Photosynthesis ( FOH-t\u0259-SINTH-\u0259-sis) is a system of biological processes by which photopigment-bearing autotrophic organisms, such as most plants, algae and cyanobacteria, convert light energy \u2014 typic"
+  },
+  {
+    "timestamp": "2026-05-02 14:20:26",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "photosynthesis",
+    "output": "Photosynthesis ( FOH-t\u0259-SINTH-\u0259-sis) is a system of biological processes by which photopigment-bearing autotrophic organisms, such as most plants, algae and cyanobacteria, convert light energy \u2014 typic"
+  },
+  {
+    "timestamp": "2026-05-02 14:21:44",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "None",
+    "output": "Ambiguous topic. Did you mean: ['negatory', 'Non (given name)', 'Non Boonjumnong', 'Rena N\u014dnen', 'Nozomi \u014csaka']"
+  },
+  {
+    "timestamp": "2026-05-02 14:22:53",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Photosynthesis",
+    "output": "SUCCESS: Notes saved to 'notes/photosynthesis_20260502_142253.txt'"
+  },
+  {
+    "timestamp": "2026-05-02 14:23:04",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Photosynthesis",
+    "output": "SUCCESS: Notes saved to 'notes/photosynthesis_20260502_142304.txt'"
+  },
+  {
+    "timestamp": "2026-05-02 14:23:25",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Photosynthesis",
+    "output": "SUCCESS: Notes saved to 'notes/photosynthesis_20260502_142325.txt'"
+  },
+  {
+    "timestamp": "2026-05-02 14:23:48",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Photosynthesis",
+    "output": "SUCCESS: Notes saved to 'notes/photosynthesis_20260502_142348.txt'"
+  },
+  {
+    "timestamp": "2026-05-02 14:24:11",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Photosynthesis",
+    "output": "SUCCESS: Notes saved to 'notes/photosynthesis_20260502_142411.txt'"
+  },
+  {
+    "timestamp": "2026-05-02 14:27:48",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Photosynthesis",
+    "output": "SUCCESS: Notes saved to 'notes/photosynthesis_20260502_142748.txt'"
+  },
+  {
+    "timestamp": "2026-05-02 14:28:25",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Photosynthesis",
+    "output": "SUCCESS: Notes saved to 'notes/photosynthesis_20260502_142825.txt'"
+  },
+  {
+    "timestamp": "2026-05-02 14:28:49",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Photosynthesis",
+    "output": "SUCCESS: Notes saved to 'notes/photosynthesis_20260502_142849.txt'"
+  },
+  {
+    "timestamp": "2026-05-02 14:29:17",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Photosynthesis",
+    "output": "SUCCESS: Notes saved to 'notes/photosynthesis_20260502_142917.txt'"
+  },
+  {
+    "timestamp": "2026-05-02 14:33:32",
+    "agent": "QuizAgent",
+    "action": "read_latest_notes",
+    "input": "Photosynthesis",
+    "output": "Topic: Photosynthesis\nGenerated: 2026-05-02 14:29:17\n==================================================\n\nThere is no one-size-fits-all solution that can fulfill all possible user needs."
+  },
+  {
+    "timestamp": "2026-05-02 14:33:38",
+    "agent": "System",
+    "action": "pipeline_complete",
+    "input": "Photosynthesis",
+    "output": "All agents finished successfully"
+  },
+  {
+    "timestamp": "2026-05-03 10:03:30",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "Photosynthesis",
+    "output": "Study assistant pipeline initiated"
+  },
+  {
+    "timestamp": "2026-05-03 10:03:58",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "Photosynthesis",
+    "output": "Photosynthesis ( FOH-t\u0259-SINTH-\u0259-sis) is a system of biological processes by which photopigment-bearing autotrophic organisms, such as most plants, algae and cyanobacteria, convert light energy \u2014 typic"
+  },
+  {
+    "timestamp": "2026-05-03 10:05:17",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "Photosynthesis",
+    "output": "initiated"
+  },
+  {
+    "timestamp": "2026-05-03 10:05:20",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "Photosynthesis",
+    "output": "Photosynthesis ( FOH-t\u0259-SINTH-\u0259-sis) is a system of biological processes by which photopigment-bearing autotrophic organisms, such as most plants, algae and cyanobacteria, convert light energy \u2014 typic"
+  },
+  {
+    "timestamp": "2026-05-03 10:05:45",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Photosynthesis",
+    "output": "SUCCESS: Notes saved to 'notes/photosynthesis_20260503_100545.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 10:06:06",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Photosynthesis",
+    "output": "SUCCESS: Notes saved to 'notes/photosynthesis_20260503_100606.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 10:08:45",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Photosynthesis",
+    "output": "SUCCESS: Notes saved to 'notes/photosynthesis_20260503_100845.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 10:10:49",
+    "agent": "QuizAgent",
+    "action": "read_latest_notes",
+    "input": "Photosynthesis",
+    "output": "Topic: Photosynthesis\nGenerated: 2026-05-03 10:08:45\n==================================================\n\n Photosynthesis is a system of biological processes by which photopigment-bearing autotrophic o"
+  },
+  {
+    "timestamp": "2026-05-03 10:11:18",
+    "agent": "System",
+    "action": "pipeline_complete",
+    "input": "Photosynthesis",
+    "output": "success"
+  },
+  {
+    "timestamp": "2026-05-03 10:19:21",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "Photosynthesis",
+    "output": "initiated"
+  },
+  {
+    "timestamp": "2026-05-03 10:19:23",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "Photosynthesis",
+    "output": "Photosynthesis ( FOH-t\u0259-SINTH-\u0259-sis) is a system of biological processes by which photopigment-bearing autotrophic organisms, such as most plants, algae and cyanobacteria, convert light energy \u2014 typic"
+  },
+  {
+    "timestamp": "2026-05-03 10:20:39",
+    "agent": "System",
+    "action": "pipeline_complete",
+    "input": "Photosynthesis",
+    "output": "success"
+  },
+  {
+    "timestamp": "2026-05-03 10:22:30",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "DNA",
+    "output": "initiated"
+  },
+  {
+    "timestamp": "2026-05-03 10:22:33",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "DNA",
+    "output": "Ambiguous topic. Did you mean: ['Sodium', 'Avogadro constant', 'Nucleophilic addition', 'Numerical aperture', 'nanoampere']"
+  },
+  {
+    "timestamp": "2026-05-03 10:22:46",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Ambiguous topic",
+    "output": "SUCCESS: Notes saved to 'notes/ambiguous_topic_20260503_102246.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 10:22:55",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Ambiguous topic",
+    "output": "SUCCESS: Notes saved to 'notes/ambiguous_topic_20260503_102255.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 10:23:00",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Ambiguous topic",
+    "output": "SUCCESS: Notes saved to 'notes/ambiguous_topic_20260503_102300.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 10:23:05",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Ambiguous topic",
+    "output": "SUCCESS: Notes saved to 'notes/ambiguous_topic_20260503_102305.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 10:23:18",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Ambiguous topic",
+    "output": "SUCCESS: Notes saved to 'notes/ambiguous_topic_20260503_102318.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 10:23:21",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Ambiguous topic",
+    "output": "SUCCESS: Notes saved to 'notes/ambiguous_topic_20260503_102321.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 10:23:26",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Ambiguous topic",
+    "output": "SUCCESS: Notes saved to 'notes/ambiguous_topic_20260503_102326.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 10:23:40",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "",
+    "output": "SUCCESS: Notes saved to 'notes/_20260503_102340.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 10:23:44",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Ambiguous topic",
+    "output": "SUCCESS: Notes saved to 'notes/ambiguous_topic_20260503_102344.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 10:23:49",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Ambiguous topic",
+    "output": "SUCCESS: Notes saved to 'notes/ambiguous_topic_20260503_102349.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 10:25:01",
+    "agent": "System",
+    "action": "pipeline_complete",
+    "input": "DNA",
+    "output": "success"
+  },
+  {
+    "timestamp": "2026-05-03 10:33:35",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "Solar System",
+    "output": "initiated"
+  },
+  {
+    "timestamp": "2026-05-03 10:33:37",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "Solar System",
+    "output": "No Wikipedia page found for 'Solar System'."
+  },
+  {
+    "timestamp": "2026-05-03 10:33:59",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Solar System",
+    "output": "SUCCESS: Notes saved to 'notes/solar_system_20260503_103359.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 10:34:06",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Solar System",
+    "output": "SUCCESS: Notes saved to 'notes/solar_system_20260503_103406.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 10:34:16",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Solar System",
+    "output": "SUCCESS: Notes saved to 'notes/solar_system_20260503_103416.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 10:34:26",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Solar System",
+    "output": "SUCCESS: Notes saved to 'notes/solar_system_20260503_103426.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 10:34:31",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Solar System",
+    "output": "SUCCESS: Notes saved to 'notes/solar_system_20260503_103431.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 10:34:51",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Solar System",
+    "output": "SUCCESS: Notes saved to 'notes/solar_system_20260503_103451.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 10:34:57",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Solar System",
+    "output": "SUCCESS: Notes saved to 'notes/solar_system_20260503_103457.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 10:35:00",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Solar System",
+    "output": "SUCCESS: Notes saved to 'notes/solar_system_20260503_103500.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 10:35:14",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Solar System",
+    "output": "SUCCESS: Notes saved to 'notes/solar_system_20260503_103514.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 10:35:18",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Solar System",
+    "output": "SUCCESS: Notes saved to 'notes/solar_system_20260503_103518.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 10:35:22",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Solar System",
+    "output": "SUCCESS: Notes saved to 'notes/solar_system_20260503_103522.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 10:35:25",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Solar System",
+    "output": "SUCCESS: Notes saved to 'notes/solar_system_20260503_103525.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 10:36:02",
+    "agent": "System",
+    "action": "pipeline_complete",
+    "input": "Solar System",
+    "output": "success"
+  },
+  {
+    "timestamp": "2026-05-03 10:36:35",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "Machine Learning",
+    "output": "initiated"
+  },
+  {
+    "timestamp": "2026-05-03 10:36:36",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "Machine Learning",
+    "output": "No Wikipedia page found for 'Machine Learning'."
+  },
+  {
+    "timestamp": "2026-05-03 10:36:47",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Machine Learning",
+    "output": "SUCCESS: Notes saved to 'notes/machine_learning_20260503_103647.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 10:37:28",
+    "agent": "System",
+    "action": "pipeline_complete",
+    "input": "Machine Learning",
+    "output": "success"
+  },
+  {
+    "timestamp": "2026-05-03 10:39:11",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "Machine Learning",
+    "output": "initiated"
+  },
+  {
+    "timestamp": "2026-05-03 10:39:12",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "Machine Learning",
+    "output": "No Wikipedia page found for 'Machine Learning'."
+  },
+  {
+    "timestamp": "2026-05-03 10:39:54",
+    "agent": "System",
+    "action": "pipeline_complete",
+    "input": "Machine Learning",
+    "output": "success"
+  },
+  {
+    "timestamp": "2026-05-03 10:40:57",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "Solar System",
+    "output": "initiated"
+  },
+  {
+    "timestamp": "2026-05-03 10:40:59",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "Solar System",
+    "output": "No Wikipedia page found for 'Solar System'."
+  },
+  {
+    "timestamp": "2026-05-03 10:41:37",
+    "agent": "System",
+    "action": "pipeline_complete",
+    "input": "Solar System",
+    "output": "success"
+  },
+  {
+    "timestamp": "2026-05-03 10:42:22",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "Photosynthesis",
+    "output": "initiated"
+  },
+  {
+    "timestamp": "2026-05-03 10:42:25",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "Photosynthesis",
+    "output": "Photosynthesis ( FOH-t\u0259-SINTH-\u0259-sis) is a system of biological processes by which photopigment-bearing autotrophic organisms, such as most plants, algae and cyanobacteria, convert light energy \u2014 typic"
+  },
+  {
+    "timestamp": "2026-05-03 10:43:01",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Photosynthesis",
+    "output": "SUCCESS: Notes saved to 'notes/photosynthesis_20260503_104301.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 10:43:32",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Photosynthesis",
+    "output": "SUCCESS: Notes saved to 'notes/photosynthesis_20260503_104332.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 10:44:05",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Photosynthesis",
+    "output": "SUCCESS: Notes saved to 'notes/photosynthesis_20260503_104405.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 10:45:50",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Photosynthesis",
+    "output": "SUCCESS: Notes saved to 'notes/photosynthesis_20260503_104550.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 10:47:07",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Photosynthesis",
+    "output": "SUCCESS: Notes saved to 'notes/photosynthesis_20260503_104707.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 10:47:42",
+    "agent": "System",
+    "action": "pipeline_complete",
+    "input": "Photosynthesis",
+    "output": "success"
+  },
+  {
+    "timestamp": "2026-05-03 10:58:52",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "Machine learning",
+    "output": "initiated"
+  },
+  {
+    "timestamp": "2026-05-03 10:58:54",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "Machine learning",
+    "output": "No Wikipedia page found for 'Machine learning'."
+  },
+  {
+    "timestamp": "2026-05-03 11:00:37",
+    "agent": "System",
+    "action": "pipeline_complete",
+    "input": "Machine learning",
+    "output": "success"
+  },
+  {
+    "timestamp": "2026-05-03 11:06:47",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "Machine Learning",
+    "output": "initiated"
+  },
+  {
+    "timestamp": "2026-05-03 11:06:48",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "Machine Learning",
+    "output": "Machine learning (ML) is a field of study in artificial intelligence concerned with the development and study of statistical algorithms that can learn from data and generalize to unseen data, and thus"
+  },
+  {
+    "timestamp": "2026-05-03 11:07:30",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Machine Learning Study Notes",
+    "output": "SUCCESS: Notes saved to 'notes/machine_learning_study_notes_20260503_110730.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 11:08:00",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Machine Learning Study Notes",
+    "output": "SUCCESS: Notes saved to 'notes/machine_learning_study_notes_20260503_110800.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 11:08:32",
+    "agent": "System",
+    "action": "pipeline_complete",
+    "input": "Machine Learning",
+    "output": "success"
+  },
+  {
+    "timestamp": "2026-05-03 11:08:53",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "Machine Learning",
+    "output": "initiated"
+  },
+  {
+    "timestamp": "2026-05-03 11:08:54",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "Machine Learning",
+    "output": "Unexpected error while searching Wikipedia: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "timestamp": "2026-05-03 11:09:39",
+    "agent": "System",
+    "action": "pipeline_complete",
+    "input": "Machine Learning",
+    "output": "success"
+  },
+  {
+    "timestamp": "2026-05-03 11:11:21",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "machine learning",
+    "output": "initiated"
+  },
+  {
+    "timestamp": "2026-05-03 11:11:22",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "machine learning",
+    "output": "No Wikipedia page found for 'machine learning'."
+  },
+  {
+    "timestamp": "2026-05-03 11:11:36",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "machine learning",
+    "output": "SUCCESS: Notes saved to 'notes/machine_learning_20260503_111136.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 11:11:45",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "machine learning",
+    "output": "SUCCESS: Notes saved to 'notes/machine_learning_20260503_111145.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 11:11:49",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "machine learning",
+    "output": "SUCCESS: Notes saved to 'notes/machine_learning_20260503_111149.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 11:11:54",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "machine learning",
+    "output": "SUCCESS: Notes saved to 'notes/machine_learning_20260503_111154.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 11:12:01",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "machine learning",
+    "output": "SUCCESS: Notes saved to 'notes/machine_learning_20260503_111201.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 11:12:40",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "machine learning",
+    "output": "SUCCESS: Notes saved to 'notes/machine_learning_20260503_111240.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 11:13:06",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "machine learning",
+    "output": "SUCCESS: Notes saved to 'notes/machine_learning_20260503_111306.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 11:13:24",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "machine learning",
+    "output": "SUCCESS: Notes saved to 'notes/machine_learning_20260503_111324.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 11:13:43",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "machine learning",
+    "output": "SUCCESS: Notes saved to 'notes/machine_learning_20260503_111343.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 11:13:53",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "machine learning",
+    "output": "SUCCESS: Notes saved to 'notes/machine_learning_20260503_111353.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 11:14:15",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "machine learning",
+    "output": "SUCCESS: Notes saved to 'notes/machine_learning_20260503_111415.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 11:16:01",
+    "agent": "System",
+    "action": "pipeline_complete",
+    "input": "machine learning",
+    "output": "success"
+  },
+  {
+    "timestamp": "2026-05-03 18:53:46",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "Solar System",
+    "output": "initiated"
+  },
+  {
+    "timestamp": "2026-05-03 18:53:47",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "Solar System",
+    "output": "The Solar System is the gravitationally bound system of the Sun and the masses that orbit it, most prominently its eight planets, of which Earth is one. The system formed about 4.6 billion years ago w"
+  },
+  {
+    "timestamp": "2026-05-03 18:55:19",
+    "agent": "System",
+    "action": "pipeline_complete",
+    "input": "Solar System",
+    "output": "success"
+  },
+  {
+    "timestamp": "2026-05-03 19:07:29",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "Photosynthesis",
+    "output": "Photosynthesis ( FOH-t\u0259-SINTH-\u0259-sis) is a system of biological processes by which photopigment-bearing autotrophic organisms, such as most plants, algae and cyanobacteria, convert light energy \u2014 typic"
+  },
+  {
+    "timestamp": "2026-05-03 19:18:54",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "Photosynthesis",
+    "output": "Photosynthesis ( FOH-t\u0259-SINTH-\u0259-sis) is a system of biological processes by which photopigment-bearing autotrophic organisms, such as most plants, algae and cyanobacteria, convert light energy \u2014 typic"
+  },
+  {
+    "timestamp": "2026-05-03 19:21:08",
+    "agent": "System",
+    "action": "pipeline_complete",
+    "input": "Photosynthesis",
+    "output": "success"
+  },
+  {
+    "timestamp": "2026-05-03 19:28:47",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "Photosynthesis",
+    "output": "Photosynthesis ( FOH-t\u0259-SINTH-\u0259-sis) is a system of biological processes by which photopigment-bearing autotrophic organisms, such as most plants, algae and cyanobacteria, convert light energy \u2014 typic"
+  },
+  {
+    "timestamp": "2026-05-03 19:30:45",
+    "agent": "System",
+    "action": "pipeline_complete",
+    "input": "Photosynthesis",
+    "output": "success"
+  },
+  {
+    "timestamp": "2026-05-03 20:06:50",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "Machine Learning",
+    "output": "initiated"
+  },
+  {
+    "timestamp": "2026-05-03 20:06:55",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "Machine Learning",
+    "output": "Unexpected error while searching Wikipedia: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "timestamp": "2026-05-03 20:11:07",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "Machine Learning",
+    "output": "initiated"
+  },
+  {
+    "timestamp": "2026-05-03 20:11:10",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "Machine Learning",
+    "output": "Machine learning (ML) is a field of study in artificial intelligence concerned with the development and study of statistical algorithms that can learn from data and generalize to unseen data, and thus"
+  },
+  {
+    "timestamp": "2026-05-03 20:12:35",
+    "agent": "System",
+    "action": "pipeline_complete",
+    "input": "Machine Learning",
+    "output": "success"
+  },
+  {
+    "timestamp": "2026-05-03 20:19:47",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "Machine Learning",
+    "output": "initiated"
+  },
+  {
+    "timestamp": "2026-05-03 20:19:48",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "Machine Learning",
+    "output": "Machine learning (ML) is a field of study in artificial intelligence concerned with the development and study of statistical algorithms that can learn from data and generalize to unseen data, and thus"
+  },
+  {
+    "timestamp": "2026-05-03 20:21:10",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Machine Learning Basics and History",
+    "output": "SUCCESS: Notes saved to 'notes/machine_learning_basics_and_history_20260503_202110.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 20:21:34",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Machine Learning Basics",
+    "output": "SUCCESS: Notes saved to 'notes/machine_learning_basics_20260503_202134.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 20:23:01",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Machine Learning Basics",
+    "output": "SUCCESS: Notes saved to 'notes/machine_learning_basics_20260503_202301.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 20:27:55",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "Machine Learning",
+    "output": "initiated"
+  },
+  {
+    "timestamp": "2026-05-03 20:27:59",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "Machine Learning",
+    "output": "Machine learning (ML) is a field of study in artificial intelligence concerned with the development and study of statistical algorithms that can learn from data and generalize to unseen data, and thus"
+  },
+  {
+    "timestamp": "2026-05-03 20:29:13",
+    "agent": "System",
+    "action": "pipeline_complete",
+    "input": "Machine Learning",
+    "output": "success"
+  },
+  {
+    "timestamp": "2026-05-03 20:32:47",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "Machine Learning",
+    "output": "initiated"
+  },
+  {
+    "timestamp": "2026-05-03 20:32:48",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "Machine Learning",
+    "output": "Machine learning (ML) is a field of study in artificial intelligence concerned with the development and study of statistical algorithms that can learn from data and generalize to unseen data, and thus"
+  },
+  {
+    "timestamp": "2026-05-03 20:33:45",
+    "agent": "System",
+    "action": "pipeline_complete",
+    "input": "Machine Learning",
+    "output": "success"
+  },
+  {
+    "timestamp": "2026-05-03 20:37:24",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "Machine Learning",
+    "output": "initiated"
+  },
+  {
+    "timestamp": "2026-05-03 20:37:26",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "Machine Learning",
+    "output": "Machine learning (ML) is a field of study in artificial intelligence concerned with the development and study of statistical algorithms that can learn from data and generalize to unseen data, and thus"
+  },
+  {
+    "timestamp": "2026-05-03 20:37:53",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Machine Learning",
+    "output": "SUCCESS: Notes saved to 'notes/machine_learning_20260503_203753.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 20:38:04",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Machine Learning",
+    "output": "SUCCESS: Notes saved to 'notes/machine_learning_20260503_203804.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 20:38:16",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "History of Machine Learning",
+    "output": "SUCCESS: Notes saved to 'notes/history_of_machine_learning_20260503_203816.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 20:38:36",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Machine Learning",
+    "output": "SUCCESS: Notes saved to 'notes/machine_learning_20260503_203836.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 20:40:15",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Machine Learning",
+    "output": "SUCCESS: Notes saved to 'notes/machine_learning_20260503_204015.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 20:41:04",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Machine Learning",
+    "output": "SUCCESS: Notes saved to 'notes/machine_learning_20260503_204104.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 20:45:07",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "Machine Learning",
+    "output": "initiated"
+  },
+  {
+    "timestamp": "2026-05-03 20:45:09",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "Machine Learning",
+    "output": "Machine learning (ML) is a field of study in artificial intelligence concerned with the development and study of statistical algorithms that can learn from data and generalize to unseen data, and thus"
+  },
+  {
+    "timestamp": "2026-05-03 20:46:37",
+    "agent": "System",
+    "action": "pipeline_complete",
+    "input": "Machine Learning",
+    "output": "success"
+  },
+  {
+    "timestamp": "2026-05-03 20:48:17",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "Machine Learning",
+    "output": "initiated"
+  },
+  {
+    "timestamp": "2026-05-03 20:48:19",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "Machine Learning",
+    "output": "Machine learning (ML) is a field of study in artificial intelligence concerned with the development and study of statistical algorithms that can learn from data and generalize to unseen data, and thus"
+  },
+  {
+    "timestamp": "2026-05-03 20:48:53",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Machine Learning",
+    "output": "SUCCESS: Notes saved to 'notes/machine_learning_20260503_204853.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 20:50:02",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Machine Learning",
+    "output": "SUCCESS: Notes saved to 'notes/machine_learning_20260503_205002.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 20:50:06",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Machine Learning",
+    "output": "SUCCESS: Notes saved to 'notes/machine_learning_20260503_205006.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 20:50:12",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Machine Learning",
+    "output": "SUCCESS: Notes saved to 'notes/machine_learning_20260503_205012.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 20:50:25",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Machine Learning",
+    "output": "SUCCESS: Notes saved to 'notes/machine_learning_20260503_205025.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 20:50:36",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "None",
+    "output": "SUCCESS: Notes saved to 'notes/none_20260503_205036.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 20:50:48",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "None",
+    "output": "SUCCESS: Notes saved to 'notes/none_20260503_205048.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 20:51:20",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Machine Learning",
+    "output": "SUCCESS: Notes saved to 'notes/machine_learning_20260503_205120.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 20:52:24",
+    "agent": "System",
+    "action": "pipeline_complete",
+    "input": "Machine Learning",
+    "output": "success"
+  },
+  {
+    "timestamp": "2026-05-03 20:55:08",
+    "agent": "System",
+    "action": "pipeline_start",
+    "input": "Machine Learning",
+    "output": "initiated"
+  },
+  {
+    "timestamp": "2026-05-03 20:55:11",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "Machine Learning",
+    "output": "Machine learning (ML) is a field of study in artificial intelligence concerned with the development and study of statistical algorithms that can learn from data and generalize to unseen data, and thus"
+  },
+  {
+    "timestamp": "2026-05-03 20:56:53",
+    "agent": "System",
+    "action": "pipeline_complete",
+    "input": "Machine Learning",
+    "output": "success"
+  },
+  {
+    "timestamp": "2026-05-03 20:57:08",
+    "agent": "TestAgent",
+    "action": "test_action",
+    "input": "input_data",
+    "output": "output_data"
+  },
+  {
+    "timestamp": "2026-05-03 20:57:08",
+    "agent": "ResearchAgent",
+    "action": "search",
+    "input": "Gravity",
+    "output": "Result text"
+  },
+  {
+    "timestamp": "2026-05-03 20:57:08",
+    "agent": "TestAgent",
+    "action": "json_test",
+    "input": "input",
+    "output": "output"
+  },
+  {
+    "timestamp": "2026-05-03 20:57:08",
+    "agent": "SummarizerAgent",
+    "action": "save_notes",
+    "input": "topic",
+    "output": "saved"
+  },
+  {
+    "timestamp": "2026-05-03 20:57:08",
+    "agent": "Agent1",
+    "action": "action1",
+    "input": "in1",
+    "output": "out1"
+  },
+  {
+    "timestamp": "2026-05-03 20:57:08",
+    "agent": "Agent2",
+    "action": "action2",
+    "input": "in2",
+    "output": "out2"
+  },
+  {
+    "timestamp": "2026-05-03 20:58:18",
+    "agent": "ResearchAgent",
+    "action": "search_wikipedia",
+    "input": "Machine Learning",
+    "output": "Machine learning (ML) is a field of study in artificial intelligence concerned with the development and study of statistical algorithms that can learn from data and generalize to unseen data, and thus"
+  },
+  {
+    "timestamp": "2026-05-03 20:59:12",
+    "agent": "SummarizerAgent",
+    "action": "save_study_notes",
+    "input": "Machine Learning Basics",
+    "output": "SUCCESS: Notes saved to 'notes/machine_learning_basics_20260503_205912.txt'"
+  },
+  {
+    "timestamp": "2026-05-03 21:00:49",
+    "agent": "System",
+    "action": "pipeline_complete",
+    "input": "Machine Learning",
+    "output": "success"
+  }
+]

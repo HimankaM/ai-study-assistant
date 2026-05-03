@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Study Assistant</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{font-family:'Segoe UI',sans-serif;background:#0a0d14;color:#e0e6f0;min-height:100vh;}
+
+    /* HEADER */
+    header{background:linear-gradient(135deg,#0f1520,#1a2035);padding:20px 40px;border-bottom:1px solid #1e2d4a;display:flex;align-items:center;gap:16px;}
+    header .logo{font-size:32px;}
+    header h1{font-size:20px;font-weight:700;color:#60a5fa;}
+    header p{font-size:12px;color:#64748b;margin-top:2px;}
+    .badge{margin-left:auto;background:#0f2010;color:#4ade80;border:1px solid #166534;padding:5px 14px;border-radius:20px;font-size:11px;font-weight:600;}
+
+    /* LAYOUT */
+    .container{max-width:1100px;margin:0 auto;padding:28px 20px;}
+
+    /* INPUT */
+    .input-card{background:#0f1520;border:1px solid #1e2d4a;border-radius:16px;padding:28px;margin-bottom:24px;}
+    .input-card h2{font-size:15px;color:#94a3b8;margin-bottom:16px;font-weight:500;}
+    .input-row{display:flex;gap:10px;}
+    .input-row input{flex:1;background:#080b12;border:1px solid #1e2d4a;border-radius:10px;padding:13px 16px;color:#e0e6f0;font-size:14px;outline:none;transition:border-color 0.2s;}
+    .input-row input:focus{border-color:#3b82f6;}
+    .input-row input::placeholder{color:#334155;}
+    .btn{background:linear-gradient(135deg,#2563eb,#3b82f6);color:#fff;border:none;padding:13px 28px;border-radius:10px;font-size:14px;font-weight:600;cursor:pointer;transition:all 0.2s;white-space:nowrap;}
+    .btn:hover{opacity:0.9;transform:translateY(-1px);}
+    .btn:disabled{opacity:0.4;cursor:not-allowed;transform:none;}
+
+    /* AGENTS */
+    .agents{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:20px;}
+    .agent{background:#0f1520;border:1px solid #1e2d4a;border-radius:12px;padding:16px;text-align:center;transition:all 0.3s;}
+    .agent .icon{font-size:26px;margin-bottom:6px;}
+    .agent .name{font-size:12px;font-weight:600;color:#94a3b8;}
+    .agent .tag{font-size:10px;color:#334155;margin-top:4px;min-height:14px;}
+    .agent.active{border-color:#3b82f6;background:#0f1a2e;box-shadow:0 0 16px rgba(59,130,246,0.2);}
+    .agent.active .tag{color:#60a5fa;}
+    .agent.done{border-color:#22c55e;background:#0a1a0f;}
+    .agent.done .tag{color:#4ade80;}
+
+    /* PROGRESS */
+    .progress-wrap{background:#0f1520;border:1px solid #1e2d4a;border-radius:12px;padding:18px 22px;margin-bottom:20px;display:none;}
+    .progress-wrap.show{display:block;}
+    .prog-top{display:flex;justify-content:space-between;font-size:12px;color:#64748b;margin-bottom:8px;}
+    .prog-bg{background:#080b12;border-radius:6px;height:6px;overflow:hidden;}
+    .prog-fill{height:100%;background:linear-gradient(90deg,#2563eb,#60a5fa);border-radius:6px;transition:width 0.5s ease;width:0%;}
+
+    /* PANELS */
+    .panels{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px;}
+    .panel{background:#0f1520;border:1px solid #1e2d4a;border-radius:14px;overflow:hidden;transition:border-color 0.3s;}
+    .panel.lit{border-color:#22c55e;}
+    .panel-head{padding:12px 18px;border-bottom:1px solid #1e2d4a;display:flex;align-items:center;gap:8px;background:#090d18;}
+    .panel-head .icon{font-size:16px;}
+    .panel-head h3{font-size:13px;font-weight:600;color:#94a3b8;}
+    .panel-head .tag{margin-left:auto;font-size:10px;background:#1e2d4a;color:#64748b;padding:2px 8px;border-radius:8px;}
+    .panel-body{padding:16px;min-height:160px;max-height:280px;overflow-y:auto;font-size:12px;line-height:1.7;color:#94a3b8;white-space:pre-wrap;word-break:break-word;}
+    .panel-body::-webkit-scrollbar{width:3px;}
+    .panel-body::-webkit-scrollbar-thumb{background:#1e2d4a;border-radius:3px;}
+    .placeholder{color:#1e2d4a;font-style:italic;}
+
+    /* QUIZ */
+    .quiz-panel{background:#0f1520;border:1px solid #1e2d4a;border-radius:14px;overflow:hidden;margin-bottom:16px;transition:border-color 0.3s;}
+    .quiz-panel.lit{border-color:#f59e0b;}
+    .quiz-body{padding:18px 22px;font-size:13px;line-height:1.9;color:#94a3b8;white-space:pre-wrap;max-height:380px;overflow-y:auto;}
+    .quiz-body::-webkit-scrollbar{width:3px;}
+    .quiz-body::-webkit-scrollbar-thumb{background:#1e2d4a;border-radius:3px;}
+
+    /* STATUS */
+    .status-bar{background:#0f1520;border:1px solid #1e2d4a;border-radius:10px;padding:11px 18px;font-size:12px;color:#64748b;display:flex;align-items:center;gap:8px;}
+    .dot{width:7px;height:7px;border-radius:50%;background:#1e2d4a;flex-shrink:0;transition:background 0.3s;}
+    .dot.running{background:#3b82f6;animation:pulse 1s infinite;}
+    .dot.done{background:#22c55e;}
+    .dot.error{background:#ef4444;}
+    @keyframes pulse{0%,100%{opacity:1;}50%{opacity:0.3;}}
+
+    /* RESPONSIVE */
+    @media(max-width:650px){
+      .agents{grid-template-columns:repeat(2,1fr);}
+      .panels{grid-template-columns:1fr;}
+      .input-row{flex-direction:column;}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">🎓</div>
+  <div>
+    <h1>AI Study Assistant</h1>
+    <p>Multi-Agent System · CrewAI · Ollama llama3.1 · Zero Cost</p>
+  </div>
+  <div class="badge">🟢 Running Locally</div>
+</header>
+
+<div class="container">
+
+  <!-- Input -->
+  <div class="input-card">
+    <h2>📚 What do you want to study today?</h2>
+    <div class="input-row">
+      <input type="text" id="topicInput" placeholder="e.g. Photosynthesis, DNA, Solar System, Machine Learning..."/>
+      <button class="btn" id="startBtn" onclick="start()">▶ Start</button>
+    </div>
+  </div>
+
+  <!-- Agents -->
+  <div class="agents">
+    <div class="agent" id="a-coord">
+      <div class="icon">🧭</div>
+      <div class="name">Coordinator</div>
+      <div class="tag" id="t-coord">Idle</div>
+    </div>
+    <div class="agent" id="a-research">
+      <div class="icon">🔍</div>
+      <div class="name">Research Specialist</div>
+      <div class="tag" id="t-research">Idle</div>
+    </div>
+    <div class="agent" id="a-summarizer">
+      <div class="icon">📝</div>
+      <div class="name">Summarizer</div>
+      <div class="tag" id="t-summarizer">Idle</div>
+    </div>
+    <div class="agent" id="a-quiz">
+      <div class="icon">🧠</div>
+      <div class="name">Quiz Generator</div>
+      <div class="tag" id="t-quiz">Idle</div>
+    </div>
+  </div>
+
+  <!-- Progress -->
+  <div class="progress-wrap" id="progWrap">
+    <div class="prog-top">
+      <span id="progLabel">Starting...</span>
+      <span id="progPct">0%</span>
+    </div>
+    <div class="prog-bg"><div class="prog-fill" id="progFill"></div></div>
+  </div>
+
+  <!-- Output Panels -->
+  <div class="panels">
+    <div class="panel" id="p-research">
+      <div class="panel-head">
+        <span class="icon">🔍</span>
+        <h3>Research Output</h3>
+        <span class="tag">Wikipedia</span>
+      </div>
+      <div class="panel-body" id="o-research">
+        <span class="placeholder">Wikipedia research will appear here...</span>
+      </div>
+    </div>
+    <div class="panel" id="p-notes">
+      <div class="panel-head">
+        <span class="icon">📄</span>
+        <h3>Study Notes</h3>
+        <span class="tag">Saved to /notes</span>
+      </div>
+      <div class="panel-body" id="o-notes">
+        <span class="placeholder">Study notes will appear here...</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quiz -->
+  <div class="quiz-panel" id="p-quiz">
+    <div class="panel-head">
+      <span class="icon">❓</span>
+      <h3>Generated Quiz</h3>
+      <span class="tag">5 MCQ Questions</span>
+    </div>
+    <div class="quiz-body" id="o-quiz">
+      <span class="placeholder">Your 5-question quiz will appear here once agents complete...</span>
+    </div>
+  </div>
+
+  <!-- Status -->
+  <div class="status-bar">
+    <div class="dot" id="statusDot"></div>
+    <span id="statusText">Ready — enter a topic to begin</span>
+  </div>
+
+</div>
+
+<script>
+  function setAgent(id, state, tag) {
+    document.getElementById('a-' + id).className = 'agent ' + state;
+    document.getElementById('t-' + id).textContent = tag;
+  }
+
+  function setProgress(pct, label) {
+    document.getElementById('progFill').style.width = pct + '%';
+    document.getElementById('progPct').textContent = pct + '%';
+    document.getElementById('progLabel').textContent = label;
+  }
+
+  function setStatus(type, text) {
+    document.getElementById('statusDot').className = 'dot ' + type;
+    document.getElementById('statusText').textContent = text;
+  }
+
+  function reset() {
+    ['coord','research','summarizer','quiz'].forEach(a => setAgent(a, '', 'Idle'));
+    document.getElementById('o-research').innerHTML = '<span class="placeholder">Wikipedia research will appear here...</span>';
+    document.getElementById('o-notes').innerHTML = '<span class="placeholder">Study notes will appear here...</span>';
+    document.getElementById('o-quiz').innerHTML = '<span class="placeholder">Your 5-question quiz will appear here once agents complete...</span>';
+    ['p-research','p-notes','p-quiz'].forEach(id => document.getElementById(id).classList.remove('lit'));
+    document.getElementById('progWrap').classList.remove('show');
+    setProgress(0, 'Starting...');
+    setStatus('', 'Ready — enter a topic to begin');
+  }
+
+  async function start() {
+    const topic = document.getElementById('topicInput').value.trim();
+    if (!topic) { alert('Please enter a topic!'); return; }
+
+    reset();
+    document.getElementById('startBtn').disabled = true;
+    document.getElementById('progWrap').classList.add('show');
+    setStatus('running', 'Pipeline running...');
+    setAgent('coord', 'active', 'Delegating...');
+    setProgress(10, 'Coordinator delegating tasks...');
+
+    await fetch('/run', {
+      method: 'POST',
+      headers: {'Content-Type': 'application/json'},
+      body: JSON.stringify({topic})
+    });
+
+    const evtSource = new EventSource('/stream');
+
+    evtSource.onmessage = (e) => {
+      const msg = JSON.parse(e.data);
+
+      if (msg.stage === 'research') {
+        setAgent('coord', 'done', '✓ Done');
+        setAgent('research', 'active', 'Searching Wikipedia...');
+        setProgress(25, 'Research Specialist searching Wikipedia...');
+
+      } else if (msg.stage === 'research_done') {
+        setAgent('research', 'done', '✓ Done');
+        setAgent('summarizer', 'active', 'Writing notes...');
+        setProgress(50, 'Summarizer Agent writing study notes...');
+        // Show research snippet
+        const snippet = msg.data.substring(0, 500) + (msg.data.length > 500 ? '...' : '');
+        document.getElementById('o-research').textContent = snippet;
+        document.getElementById('p-research').classList.add('lit');
+
+      } else if (msg.stage === 'summarize') {
+        setAgent('summarizer', 'active', 'Writing notes...');
+        setProgress(60, 'Formatting study notes...');
+
+      } else if (msg.stage === 'notes_done') {
+        setAgent('summarizer', 'done', '✓ Done');
+        setAgent('quiz', 'active', 'Generating quiz...');
+        setProgress(80, 'Quiz Generator creating questions...');
+        document.getElementById('o-notes').textContent = msg.data || 'Notes saved successfully.';
+        document.getElementById('p-notes').classList.add('lit');
+
+      } else if (msg.stage === 'quiz_done') {
+        setAgent('quiz', 'done', '✓ Done');
+        setProgress(100, 'Complete!');
+        document.getElementById('o-quiz').textContent = msg.data || 'Quiz generated.';
+        document.getElementById('p-quiz').classList.add('lit');
+
+      } else if (msg.stage === 'done') {
+        setStatus('done', 'Study session complete! Notes saved to /notes folder.');
+        document.getElementById('startBtn').disabled = false;
+        evtSource.close();
+
+      } else if (msg.stage === 'error') {
+        setStatus('error', 'Error: ' + msg.message);
+        document.getElementById('startBtn').disabled = false;
+        evtSource.close();
+      }
+    };
+
+    evtSource.onerror = () => {
+      setStatus('error', 'Connection lost. Please try again.');
+      document.getElementById('startBtn').disabled = false;
+      evtSource.close();
+    };
+  }
+
+  document.getElementById('topicInput').addEventListener('keypress', (e) => {
+    if (e.key === 'Enter') start();
+  });
+</script>
+</body>
+</html>
